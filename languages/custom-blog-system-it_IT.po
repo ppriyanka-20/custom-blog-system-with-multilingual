@@ -1,0 +1,104 @@
+# Custom Blog System — PO file
+# Copyright (C) 2026 Your Name
+# This file is distributed under the same license as the Custom Blog System plugin.
+# Language: Italian (Italy)
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Custom Blog System 2.0.0\n"
+"Report-Msgid-Bugs-To: https://example.com/issues\n"
+"POT-Creation-Date: 2026-04-09 19:20+0000\n"
+"PO-Revision-Date: 2026-04-09 19:20+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Italian (Italy)\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Custom Blog System build script\n"
+"X-Domain: custom-blog-system\n"
+
+#: templates/blog-list.php:47
+msgid "Our Journal"
+msgstr "Il nostro diario"
+
+#: templates/blog-list.php:50
+msgid "Latest Stories"
+msgstr "Ultimi articoli"
+
+#: templates/blog-list.php:135
+msgid "Read more about %s"
+msgstr "Leggi di più su %s"
+
+#: templates/blog-list.php:136
+msgid "Read More"
+msgstr "Leggi di più"
+
+#: templates/blog-list.php:161
+msgid "No posts found. Check back soon!"
+msgstr "Nessun articolo trovato. Ricontrolla presto!"
+
+#: templates/single-blog.php:50
+msgid "Breadcrumb"
+msgstr "Percorso di navigazione"
+
+#: templates/single-blog.php:52
+msgid "Home"
+msgstr "Home"
+
+#: templates/single-blog.php:57
+msgid "Blog"
+msgstr "Blog"
+
+#: templates/single-blog.php:97
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] "%d minuto di lettura"
+msgstr[1] "%d minuti di lettura"
+
+#: templates/single-blog.php:131
+msgid "Continue reading"
+msgstr "Continua a leggere"
+
+#: templates/single-blog.php:139
+msgid "Pages:"
+msgstr "Pagine:"
+
+#: templates/single-blog.php:166
+msgid "Written by"
+msgstr "Scritto da"
+
+#: templates/single-blog.php:184
+msgid "Post navigation"
+msgstr "Navigazione articoli"
+
+#: templates/single-blog.php:189 custom-blog-system.php:151
+msgid "Previous"
+msgstr "Precedente"
+
+#: templates/single-blog.php:200 custom-blog-system.php:152
+msgid "Next"
+msgstr "Successivo"
+
+#: templates/single-blog.php:223
+msgid "Blog sidebar"
+msgstr "Barra laterale del blog"
+
+#: templates/sidebar.php:40
+msgid "Latest Posts"
+msgstr "Ultimi articoli"
+
+#: templates/sidebar.php:88
+msgid "No other posts available."
+msgstr "Nessun altro articolo disponibile."
+
+#: templates/sidebar.php:111
+msgid "Categories"
+msgstr "Categorie"
+
+#: custom-blog-system.php:162
+msgid "Posts navigation"
+msgstr "Navigazione articoli"
+

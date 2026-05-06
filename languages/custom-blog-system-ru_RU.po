@@ -1,0 +1,104 @@
+# Custom Blog System — PO file
+# Copyright (C) 2026 Your Name
+# This file is distributed under the same license as the Custom Blog System plugin.
+# Language: Russian
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Custom Blog System 2.0.0\n"
+"Report-Msgid-Bugs-To: https://example.com/issues\n"
+"POT-Creation-Date: 2026-04-09 19:20+0000\n"
+"PO-Revision-Date: 2026-04-09 19:20+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Russian\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Custom Blog System build script\n"
+"X-Domain: custom-blog-system\n"
+
+#: templates/blog-list.php:47
+msgid "Our Journal"
+msgstr "Наш журнал"
+
+#: templates/blog-list.php:50
+msgid "Latest Stories"
+msgstr "Последние статьи"
+
+#: templates/blog-list.php:135
+msgid "Read more about %s"
+msgstr "Читать далее о %s"
+
+#: templates/blog-list.php:136
+msgid "Read More"
+msgstr "Читать далее"
+
+#: templates/blog-list.php:161
+msgid "No posts found. Check back soon!"
+msgstr "Записи не найдены. Загляните позже!"
+
+#: templates/single-blog.php:50
+msgid "Breadcrumb"
+msgstr "Хлебные крошки"
+
+#: templates/single-blog.php:52
+msgid "Home"
+msgstr "Главная"
+
+#: templates/single-blog.php:57
+msgid "Blog"
+msgstr "Блог"
+
+#: templates/single-blog.php:97
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] "%d минута чтения"
+msgstr[1] "%d минуты чтения"
+
+#: templates/single-blog.php:131
+msgid "Continue reading"
+msgstr "Продолжить чтение"
+
+#: templates/single-blog.php:139
+msgid "Pages:"
+msgstr "Страницы:"
+
+#: templates/single-blog.php:166
+msgid "Written by"
+msgstr "Автор"
+
+#: templates/single-blog.php:184
+msgid "Post navigation"
+msgstr "Навигация по записям"
+
+#: templates/single-blog.php:189 custom-blog-system.php:151
+msgid "Previous"
+msgstr "Предыдущая"
+
+#: templates/single-blog.php:200 custom-blog-system.php:152
+msgid "Next"
+msgstr "Следующая"
+
+#: templates/single-blog.php:223
+msgid "Blog sidebar"
+msgstr "Боковая панель блога"
+
+#: templates/sidebar.php:40
+msgid "Latest Posts"
+msgstr "Последние записи"
+
+#: templates/sidebar.php:88
+msgid "No other posts available."
+msgstr "Других записей нет."
+
+#: templates/sidebar.php:111
+msgid "Categories"
+msgstr "Рубрики"
+
+#: custom-blog-system.php:162
+msgid "Posts navigation"
+msgstr "Навигация по записям"
+

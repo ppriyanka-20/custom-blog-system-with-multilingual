@@ -1,0 +1,104 @@
+# Custom Blog System — PO file
+# Copyright (C) 2026 Your Name
+# This file is distributed under the same license as the Custom Blog System plugin.
+# Language: Hindi (India)
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Custom Blog System 2.0.0\n"
+"Report-Msgid-Bugs-To: https://example.com/issues\n"
+"POT-Creation-Date: 2026-04-09 19:20+0000\n"
+"PO-Revision-Date: 2026-04-09 19:20+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Hindi (India)\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Custom Blog System build script\n"
+"X-Domain: custom-blog-system\n"
+
+#: templates/blog-list.php:47
+msgid "Our Journal"
+msgstr "हमारी पत्रिका"
+
+#: templates/blog-list.php:50
+msgid "Latest Stories"
+msgstr "नवीनतम कहानियाँ"
+
+#: templates/blog-list.php:135
+msgid "Read more about %s"
+msgstr "%s के बारे में और पढ़ें"
+
+#: templates/blog-list.php:136
+msgid "Read More"
+msgstr "और पढ़ें"
+
+#: templates/blog-list.php:161
+msgid "No posts found. Check back soon!"
+msgstr "कोई पोस्ट नहीं मिली। जल्द वापस देखें!"
+
+#: templates/single-blog.php:50
+msgid "Breadcrumb"
+msgstr "ब्रेडक्रम्ब"
+
+#: templates/single-blog.php:52
+msgid "Home"
+msgstr "होम"
+
+#: templates/single-blog.php:57
+msgid "Blog"
+msgstr "ब्लॉग"
+
+#: templates/single-blog.php:97
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] "%d मिनट पढ़ें"
+msgstr[1] "%d मिनट पढ़ें"
+
+#: templates/single-blog.php:131
+msgid "Continue reading"
+msgstr "पढ़ना जारी रखें"
+
+#: templates/single-blog.php:139
+msgid "Pages:"
+msgstr "पृष्ठ:"
+
+#: templates/single-blog.php:166
+msgid "Written by"
+msgstr "द्वारा लिखित"
+
+#: templates/single-blog.php:184
+msgid "Post navigation"
+msgstr "पोस्ट नेविगेशन"
+
+#: templates/single-blog.php:189 custom-blog-system.php:151
+msgid "Previous"
+msgstr "पिछला"
+
+#: templates/single-blog.php:200 custom-blog-system.php:152
+msgid "Next"
+msgstr "अगला"
+
+#: templates/single-blog.php:223
+msgid "Blog sidebar"
+msgstr "ब्लॉग साइडबार"
+
+#: templates/sidebar.php:40
+msgid "Latest Posts"
+msgstr "नवीनतम पोस्ट"
+
+#: templates/sidebar.php:88
+msgid "No other posts available."
+msgstr "कोई अन्य पोस्ट उपलब्ध नहीं।"
+
+#: templates/sidebar.php:111
+msgid "Categories"
+msgstr "श्रेणियाँ"
+
+#: custom-blog-system.php:162
+msgid "Posts navigation"
+msgstr "पोस्ट नेविगेशन"
+
